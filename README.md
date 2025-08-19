@@ -1,6 +1,6 @@
 <!-- Animated Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Hi+there%2C+I'm+Ghost+%F0%9F%91%8B;MERN+Stack+Dev+%7C+Next.js+Expert+%7C+Three.js+Lover;Freelancer+%7C+Creative+Frontend+Engineer+%7C+Open+to+Collab" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Hi+there%2C+I'm+Ghost+%F0%9F%91%8B;MERN+Stack+Dev+%7C+Next.js+Expert+%7C+Three.js+Lover;Independent+Developer+%7C+Creative+Frontend+Engineer+%7C+Open+to+Collab" alt="Typing SVG" />
 </p>
 
 ---
@@ -42,7 +42,7 @@
 - 🛠️ **Vahaan Record Portal**  
   [`Live`](https://adviz-portal-fe.vercel.app/)
 
-- 🧼 **Markencr (Freelance Website)**  
+- 🧼 **Markencr (Open Source Project)**  
   [`Live`](https://markencr.com/)
 
 ---
@@ -51,8 +51,8 @@
 
 - 🔥 MERN stack dev with strong Next.js & TypeScript skills
 - 🧪 Building with Three.js, animations, and clean UI design
-- 👨‍💻 Freelancing on real-world web apps and custom frontends
-- 💬 Always open for dev collabs or freelance gigs
+- 👨‍💻 Working on real-world web apps and custom frontends
+- 💬 Always open for dev collabs or open source gigs
 
 ---
 

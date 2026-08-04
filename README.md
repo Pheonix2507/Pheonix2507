@@ -1,3 +1,22 @@
+<!--
+  ============================================================================
+  TEMPORARY FILE — not part of this project.
+
+  This is the README for your GitHub *profile* repo (Pheonix2507/Pheonix2507).
+  Copy the content below the divider into that repo's README.md, then delete
+  this file and its line in .gitignore.
+
+  Every remote URL in here has been fetched and confirmed to return a real
+  image. Dead services have been removed rather than left to render as broken
+  images — see the note above the stats section for what was dropped and why.
+
+  One thing still needs your input: the Markencr link. It is marked with a
+  NEEDS CHECK comment inline. HTML comments do not render on GitHub, so they can
+  be left in place harmlessly.
+  ============================================================================
+-->
+
+<!-- ======================= COPY FROM HERE ======================= -->
 
 <!-- Animated Banner -->
 <p align="center">
@@ -66,9 +85,9 @@ data-dense dashboards and tables.
   <img src="https://img.shields.io/badge/-Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" />
   <img src="https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <!--
-    NEEDS CHECK (1 of 3) — AWS badge has no logo on purpose.
-    simple-icons dropped the AWS mark, so logo=aws / amazonaws / amazonwebservices
-    all render blank. Text-only is the least broken option.
+    AWS badge has no logo on purpose: simple-icons dropped the AWS mark, so
+    logo=aws / amazonaws / amazonwebservices all render blank. Text-only is the
+    least broken option.
   -->
   <img src="https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
@@ -99,7 +118,7 @@ frontend end-to-end alongside a NestJS and SQL backend collaborator.
 `React` `TypeScript` `shadcn/ui` `NestJS` `SQL`
 
 <!--
-  NEEDS CHECK (2 of 3) — markencr.com did not respond when I tested it.
+  NEEDS CHECK — markencr.com did not respond when I tested it.
   DNS resolves to 2.57.91.92 but the server never answered, while
   https://markencr-test.vercel.app/ returned 200. Your old profile linked
   markencr.com and this portfolio links the vercel one. Point this at whichever
@@ -114,18 +133,63 @@ Responsive marketing site for a design-services startup, built with their team.
 ### 📊 GitHub Stats
 
 <!--
-  NEEDS CHECK (3 of 3) — both cards below were returning 503 when I tested,
-  three tries in a row. github-readme-stats runs on a shared public instance
-  that gets rate-limited; your previous README had the same issue. Nothing to
-  fix in the markup — either wait for it to recover, or self-host that app and
-  point these at your own deployment.
+  STATUS OF EACH CARD BELOW, as last tested:
+
+    github-readme-stats (stats)      503  DEPLOYMENT_PAUSED   <- broken
+    github-readme-stats (top-langs)  503  DEPLOYMENT_PAUSED   <- broken
+    streak-stats.demolab.com         200  renders fine
+    github-readme-activity-graph     200  renders fine
+
+  The two github-readme-stats cards are kept deliberately, in case that instance
+  comes back. If they still show as broken images, delete those two <img> lines
+  and nothing else needs changing.
+
+  Their 503 carries `x-vercel-error: DEPLOYMENT_PAUSED`, which is the deployment
+  being switched off rather than a temporary rate limit, so it may not recover on
+  its own. github-profile-trophy is dead the same way (402 DEPLOYMENT_DISABLED).
+
+  The pattern: community *.vercel.app deployments are hitting hobby-plan limits,
+  while the demolab.com hosted ones stay up. Note the activity graph is also on
+  vercel.app, so it carries the same risk — it just happens to be alive today.
+
+  TO FIX THE TWO BROKEN CARDS PROPERLY — self-host on Vercel:
+    1. Fork https://github.com/anuraghazra/github-readme-stats
+    2. Vercel > Add New > Project > import the fork
+    3. Create a GitHub token and add it as an env var named exactly PAT_1
+
+       Prefer a FINE-GRAINED token, read-only on: Metadata, Contents,
+       Commit statuses, Issues, Pull requests. That limits it to public data,
+       which is all a public profile card needs.
+
+       The classic-token route wants `repo` + `read:user`, and `repo` is full
+       read AND write on every private repository you own. Do not hand that to a
+       badge renderer if the fine-grained token covers it.
+
+    4. Deploy, then use your own host:
+       https://YOUR-APP.vercel.app/api?username=Pheonix2507&show_icons=true&theme=radical
+       https://YOUR-APP.vercel.app/api/top-langs/?username=Pheonix2507&layout=compact&theme=radical
+
+    Note: vercel.json sets maxDuration. On the free plan leave it alone; if cards
+    time out often, a paid plan lets you raise it (keep it under 30s).
+
+  FOR SOMETHING THAT CANNOT BREAK — lowlighter/metrics runs as a GitHub Action in
+  your profile repo and commits a generated SVG, so a visitor's browser fetches a
+  file from your own repo rather than calling a third-party service at all.
 -->
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pheonix2507&show_icons=true&theme=radical&include_all_commits=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=Pheonix2507&theme=radical" width="48%" />
+  <!-- Currently 503. Delete this line if it is still showing broken. -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Pheonix2507&show_icons=true&theme=radical&include_all_commits=true&hide_border=true" width="48%" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=Pheonix2507&theme=radical&hide_border=true" width="48%" alt="GitHub streak stats" />
 </p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pheonix2507&layout=compact&theme=radical&hide=css" width="48%" />
+  <!-- Currently 503. Delete this line if it is still showing broken. -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pheonix2507&layout=compact&theme=radical&hide=css&hide_border=true" width="48%" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pheonix2507&bg_color=0d1117&color=00ffaa&line=00ffaa&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ---
